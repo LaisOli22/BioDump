@@ -3,12 +3,13 @@
 Robô móvel conceitual para coleta e descarte de resíduos em uma clínica. O projeto reúne um modelo mecânico imprimível, referências visuais de componentes eletrônicos, um visualizador 3D offline e uma simulação de missão no CoppeliaSim.
 
 Elementos de Robótica
+
 Grupo:
-Alysson Fernandes
-Ian Teixeira
-Jean Felipe
-Laís Oliveira
-Márcio Medeiros
+Alysson Fernandes, 
+Ian Teixeira,
+Jean Felipe, 
+Laís Oliveira, 
+Márcio Medeiros, 
 Weslley Mattheus
 
 ## Visão geral
