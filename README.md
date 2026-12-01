@@ -2,6 +2,15 @@
 
 Robô móvel conceitual para coleta e descarte de resíduos em uma clínica. O projeto reúne um modelo mecânico imprimível, referências visuais de componentes eletrônicos, um visualizador 3D offline e uma simulação de missão no CoppeliaSim.
 
+Elementos de Robótica
+Grupo:
+Alysson Fernandes
+Ian Teixeira
+Jean Felipe
+Laís Oliveira
+Márcio Medeiros
+Weslley Mattheus
+
 ## Visão geral
 
 O BioDump percorre três pontos de coleta (Sala 101, Laboratório e Sala 102), segue até uma estação de descarte e retorna à base. A carga é representada na cena por uma esfera rígida fictícia. O descarte acontece pela **frente do robô**: o fundo articulado da cuba abre e conduz a carga por uma calha até o recipiente.
