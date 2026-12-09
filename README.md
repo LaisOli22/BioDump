@@ -44,19 +44,19 @@ O projeto possui três partes principais:
 
 ## Materiais
 
-| Categoria | Material | Quantidade | Especificação ou uso | Situação |
-|---|---|---:|---|---|
-| Controle | ESP32 | 1 | Controle do robô, comunicação Wi-Fi e servidor web | Utilizado no firmware |
-| Controle de potência | Ponte H L298N | 1 módulo | Agrupa e controla os quatro motores em dois lados | Utilizado no firmware |
-| Mobilidade | Motores DC | 4 | Tração diferencial, dois por lado | Utilizado |
-| Mobilidade | Rodas de borracha | 4 | Acionamento e contato com o chão | Utilizado |
-| Alimentação | Bateria | 1 | 6800 mAh, 7,4 V | Utilizado na montagem física |
-| Percepção | LiDAR 2D LD19/D500 | 1 | Comunicação UART a 230400 baud para varredura e navegação | Utilizado no firmware e nos testes |
-| Estrutura | Placas de acrílico | 2 | Estrutura do chassi e das plataformas | Utilizado |
-| Fixação | Parafusos | Conforme montagem | Fixação dos componentes e das placas | Verificar tamanho final |
-| Fixação | Porcas | Conforme montagem | Fixação dos componentes e das placas | Verificar tamanho final |
-| Protótipo | Protoboard | 1 | Montagem temporária dos circuitos | Utilizado |
-| Protótipo | Jumpers | Conforme necessário | Ligações da protoboard e dos módulos | Utilizado |
+| Categoria | Material | Quantidade | Especificação ou uso |
+|---|---|---:|---|
+| Controle | ESP32 | 1 | Controle do robô, comunicação Wi-Fi e servidor web |
+| Controle de potência | Ponte H L298N | 1 módulo | Agrupa e controla os quatro motores em dois lados |
+| Mobilidade | Motores DC | 4 | Tração diferencial, dois por lado |
+| Mobilidade | Rodas de borracha | 4 | Acionamento e contato com o chão | 
+| Alimentação | Bateria | 1 | 6800 mAh, 7,4 V | 
+| Percepção | LiDAR 2D LD19/D500 | 1 | Comunicação UART a 230400 baud para varredura e navegação |
+| Estrutura | Placas de acrílico | 2 | Estrutura do chassi e das plataformas |
+| Fixação | Parafusos | Conforme montagem | Fixação dos componentes e das placas |
+| Fixação | Porcas | Conforme montagem | Fixação dos componentes e das placas | 
+| Protótipo | Protoboard | 1 | Montagem temporária dos circuitos | 
+| Protótipo | Jumpers | Conforme necessário | Ligações da protoboard e dos módulos |
 
 A [lista detalhada de materiais](BioDump_v3/documentacao/Lista_Materiais.md) também está disponível na documentação.
 
